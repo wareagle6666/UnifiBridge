@@ -1,0 +1,9 @@
+bin/
+obj/
+keys/
+appsettings.Development.json
+appsettings.Production.json
+.vs/
+bin/
+obj/
+*.user
