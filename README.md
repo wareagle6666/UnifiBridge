@@ -1,4 +1,4 @@
-# UnifiBridge
+# Unifi ( ubiquiti )Bridge
 
 One REST API for UniFi Access, Protect, Network and Hotspot. Users are addressed by email, and policies, doors, WiFi networks and cameras by name, so you never have to look up an id. Ids work too.
 
